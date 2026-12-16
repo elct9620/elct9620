@@ -18,11 +18,11 @@ Please contact me with `consultant[at]aotoki.me` for more details.
 ## Writing
 
 <!-- BLOG-POST-LIST:START -->
+- [Kobako: Fine-Grained Auditing with the Cedar Policy Language](https://blog.aotoki.me/en/posts/2026/12/16/kobako-fine-grained-audit-with-cedar/) · [中文](https://blog.aotoki.me/posts/2026/12/16/kobako-fine-grained-audit-with-cedar/) · 2026-12-16
 - [Kobako: Simulating a Filesystem with SQLite to Implement Memory](https://blog.aotoki.me/en/posts/2026/12/09/kobako-sqlite-virtual-filesystem-memory/) · [中文](https://blog.aotoki.me/posts/2026/12/09/kobako-sqlite-virtual-filesystem-memory/) · 2026-12-09
 - [Kobako: Why Releasing the GVL Doesn't Always Let You Run More](https://blog.aotoki.me/en/posts/2026/12/02/kobako-why-releasing-gvl-not-always-faster/) · [中文](https://blog.aotoki.me/posts/2026/12/02/kobako-why-releasing-gvl-not-always-faster/) · 2026-12-02
 - [What AI Coding Still Can't Do in Late 2026](https://blog.aotoki.me/en/posts/2026/11/25/what-ai-coding-still-cannot-do-2026/) · [中文](https://blog.aotoki.me/posts/2026/11/25/what-ai-coding-still-cannot-do-2026/) · 2026-11-25
-- [Kobako: From Default Allow to Deny — Balancing Convenience and Security](https://blog.aotoki.me/en/posts/2026/11/18/kobako-from-default-allow-to-deny/) · [中文](https://blog.aotoki.me/posts/2026/11/18/kobako-from-default-allow-to-deny/) · 2026-11-18
-- [Kobako: Why the Sandbox Deliberately Has No Time](https://blog.aotoki.me/en/posts/2026/11/11/kobako-why-sandbox-has-no-time/) · [中文](https://blog.aotoki.me/posts/2026/11/11/kobako-why-sandbox-has-no-time/) · 2026-11-11<!-- BLOG-POST-LIST:END -->
+- [Kobako: From Default Allow to Deny — Balancing Convenience and Security](https://blog.aotoki.me/en/posts/2026/11/18/kobako-from-default-allow-to-deny/) · [中文](https://blog.aotoki.me/posts/2026/11/18/kobako-from-default-allow-to-deny/) · 2026-11-18<!-- BLOG-POST-LIST:END -->
 
 ## Activity
 
